@@ -1,0 +1,46 @@
+/* Colours and typefaces follow seagullscantfly.com */
+:root{--navy:#143951;--moss:#6f8d62;--moss-deep:#4d6d47;--paper:#fafafa;--mist:#d3daec;--grey:#565d69;--beak:#f0b04a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--grey);font:400 18px/1.6 Palanquin,Arial,sans-serif}
+h1,h2,h3,nav a{font-family:"Libre Baskerville",Georgia,serif;color:var(--navy)}
+h1,h2,h3{line-height:1.25;letter-spacing:-.4px;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--navy)}
+a:focus-visible{outline:3px solid var(--beak);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1100px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:2}
+header{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;width:min(1100px,100% - 40px);margin:auto;padding:12px 0}
+.brand img{display:block;width:176px;height:auto}
+nav{display:flex;gap:26px}
+nav a{text-decoration:none;padding:8px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{position:relative;overflow:hidden;background:var(--moss-deep);min-height:480px;display:flex;align-items:flex-start}
+.hero .wrap{position:relative;padding:72px 0 200px}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,54px);max-width:17em}
+.hero p{color:#fff;font-size:20px;margin-top:18px;max-width:34em}
+.trail{position:absolute;inset:0;width:100%;height:100%}
+.trail use{animation:step .25s ease-out both;animation-delay:calc(var(--i)*.13s + .3s)}
+@keyframes step{from{opacity:.25}}
+.games{padding:72px 0}
+.games h2,.shop h2{font-size:clamp(24px,3vw,32px)}
+.game{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center;margin-top:28px}
+.game+.game{margin-top:72px}
+.shot img{display:block;width:100%;height:auto;border-radius:6px}
+.game h3{font-size:clamp(26px,3.4vw,38px)}
+.tag{color:var(--navy);font-weight:700;margin:6px 0 16px}
+.facts{margin-top:12px}
+.play{display:inline-block;margin-top:26px;background:var(--navy);color:#fff;font-weight:700;text-decoration:none;padding:12px 28px;border-radius:4px}
+.play:hover{background:#0c2638}
+.game.soon{display:block;background:#0d3b3c;color:#dbe8e2;border-radius:6px;padding:clamp(28px,5vw,56px)}
+.soon p{max-width:36em}
+.soon h3{color:#fff}
+.soon .tag{color:#f2b134}
+.soon .status{margin-top:24px;font-weight:700;color:#fff}
+.shop{background:var(--mist);padding:52px 0;color:#3d4552}
+.shop p{margin:8px 0 14px}
+.shop a{font-weight:700;text-underline-offset:4px}
+footer{padding:28px 0;font-size:16px}
+@media(max-width:760px){.game{grid-template-columns:minmax(0,1fr);gap:24px}.hero{min-height:440px}.hero .wrap{padding:48px 0 200px}.games{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trail use{animation:none}}
