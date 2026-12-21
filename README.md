@@ -16,4 +16,4 @@ To list a released game, put a screenshot in `images/` and add this inside the g
 </article>
 ```
 
-For an unreleased game, use `<article class="game soon">` as in the Echo Steps entry.
+For an unreleased game, use `<article class="game soon">` as in the Loopwing entry.
