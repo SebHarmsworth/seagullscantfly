@@ -2,18 +2,23 @@
 
 Static studio site, served by GitHub Pages from the root of `main`. No build step. Each game is served from its own repository.
 
-To list a released game, put a screenshot in `images/` and add this inside the games section of `index.html`:
+## Add a released game
+
+1. Save a 1520 x 1060 screenshot as `images/GAME.png`. The page shows the top part of it, so keep the board near the top.
+2. Make it the featured game: change the link, picture, name and hook in `<a class="featured">` in `index.html`.
+3. Move the game that was featured into the grid, at the top of `<ul class="grid">`:
 
 ```html
-<article class="game">
-  <a class="shot" href="https://sebharmsworth.github.io/GAME-REPO/" tabindex="-1" aria-hidden="true"><img src="images/GAME.png" width="1520" height="1040" alt=""></a>
-  <div>
+<li class="game" data-tags="gentle logic">
+  <a href="https://sebharmsworth.github.io/GAME-REPO/">
+    <img src="images/GAME.png" width="1520" height="1060" alt="" loading="lazy">
     <h3>Game name</h3>
-    <p class="tag">One-line hook.</p>
-    <p>What you do in it.</p>
-    <a class="play" href="https://sebharmsworth.github.io/GAME-REPO/">Play Game name</a>
-  </div>
-</article>
+    <p>One-line hook.</p>
+    <span class="play">Play<span class="sr"> Game name</span></span>
+  </a>
+</li>
 ```
 
-For an unreleased game, use `<article class="game soon">`, with the text directly inside it and `<p class="status">Coming soon</p>` at the end.
+`data-tags` takes any of `gentle`, `tricky` and `logic`. The filter buttons that use them are added once there are about eight games; then the grid lists every game, including the featured one, under "All games".
+
+Only list games that are live.
