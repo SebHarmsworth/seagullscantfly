@@ -22,3 +22,13 @@ Static studio site, served by GitHub Pages from the root of `main`. No build ste
 `data-tags` takes any of `gentle`, `tricky` and `logic`. The filter buttons that use them are added once there are about eight games; then the grid lists every game, including the featured one, under "All games".
 
 Only list games that are live.
+
+## Play another game box
+
+Every game loads `more-games.js` from this site, which shows a "Play another game" box with a random other game from `games.json`. When you add a game here, add it to `games.json` too (slug, name, hook, image), and every game will start suggesting it. New games need this line before `</head>`:
+
+```html
+<script src="https://sebharmsworth.github.io/seagullscantfly/more-games.js" defer></script>
+```
+
+`COUNTER` at the top of `more-games.js` turns on the GoatCounter visitor count for every game at once.
