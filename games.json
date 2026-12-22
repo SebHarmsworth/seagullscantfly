@@ -1,0 +1,52 @@
+{
+ "games": [
+  {
+   "slug": "no-left-left",
+   "name": "No Left Left",
+   "hook": "Every gate makes you forget how to walk one way. You pick which.",
+   "image": "images/no-left-left.png"
+  },
+  {
+   "slug": "heavy-gull",
+   "name": "Heavy Gull",
+   "hook": "The raft tips toward wherever you stand, and every barrel rolls downhill.",
+   "image": "images/heavy-gull.png"
+  },
+  {
+   "slug": "shadow-causeway",
+   "name": "Shadow Causeway",
+   "hook": "Shadows are solid ground, and they all point the way you walk.",
+   "image": "images/shadow-causeway.png"
+  },
+  {
+   "slug": "carry-the-post",
+   "name": "Carry the Post",
+   "hook": "Every dial you turn posts its number to the next one.",
+   "image": "images/carry-the-post.png"
+  },
+  {
+   "slug": "borrowed-dimensions",
+   "name": "Borrowed Dimensions",
+   "hook": "That wall is too tall. That plank is too short. Take from one, give to the other.",
+   "image": "images/borrowed-dimensions.png"
+  },
+  {
+   "slug": "delete-reality",
+   "name": "Delete Reality",
+   "hook": "Delete one red block, and every red block is gone. Everywhere. For good.",
+   "image": "images/delete-reality.png"
+  },
+  {
+   "slug": "pun-patch",
+   "name": "Pun Patch",
+   "hook": "Plant every seedling where it's happy.",
+   "image": "images/pun-patch.png"
+  },
+  {
+   "slug": "loopwing",
+   "name": "Loopwing",
+   "hook": "Your past self is your only teammate.",
+   "image": "images/loopwing.png"
+  }
+ ]
+}
