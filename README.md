@@ -42,4 +42,4 @@ Seb's plan (2026-12-23): browser games stay on the homepage, and the homepage he
 - Set `"live": true` in `vr-games.json` once a VR game's repo is live.
 - Before every push, run `python3 check-site.py`. It fails if a VR game reaches the homepage or `games.json`, if a page links a game missing from its list, if the VR tab shows a game that isn't live, if the homepage links the VR tab before it has a live game, or if a picture is missing.
 
-The VR tab was prepared on the local branch `vr-tab` and goes live together with the first VR game, Safe Water VR. Its picture goes in `images/safe-water-vr.png`.
+The VR tab went live on 2026-12-23 with its first game, Safe Water VR. VR pictures are 1520 x 1060 like the others, taken from the game's view from the helm.
