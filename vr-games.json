@@ -1,0 +1,6 @@
+{
+  "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
+  "games": [
+    {"slug": "safe-water-vr", "platform": "vr", "name": "Safe Water VR", "hook": "Take the wheel and bring her home on the tide.", "image": "safe-water-vr.png", "live": false}
+  ]
+}

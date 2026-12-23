@@ -79,3 +79,11 @@ footer{padding:28px 0;font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trail use,.wind{position:absolute;left:50%;top:0;width:1440px;height:520px;margin-left:-720px;overflow:visible}
 .wind path{animation:none}}
+
+/* VR games tab (vr/index.html) */
+nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.hero.vr{background:var(--navy)}
+.hero.vr .featured .new{color:var(--navy)}
+.howto{padding:44px 0 8px}
+.howto ol{margin:14px 0 0;padding-left:22px;max-width:40em;line-height:1.5}
+.howto li+li{margin-top:6px}

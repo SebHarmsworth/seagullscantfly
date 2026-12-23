@@ -32,3 +32,14 @@ Every game loads `more-games.js` from this site, which shows a "Play another gam
 ```
 
 `COUNTER` at the top of `more-games.js` turns on the GoatCounter visitor count for every game at once.
+
+## Browser games and VR games
+
+Seb's plan (2026-12-23): browser games stay on the homepage, and the homepage hero is always a browser game. VR games have their own tab, `vr/index.html` (the "VR games" link in the nav). Every game, VR included, has its own repo.
+
+- Browser games: `index.html` (featured card and grid) and `games.json`.
+- VR games: `vr/index.html` and `vr-games.json` only, each with `"platform": "vr"`. They never go in `games.json`, so the "Play another game" box never suggests them (`more-games.js` also skips anything marked `"platform": "vr"`).
+- Set `"live": true` in `vr-games.json` once a VR game's repo is live.
+- Before every push, run `python3 check-site.py`. It fails if a VR game reaches the homepage or `games.json`, if a page links a game missing from its list, if the VR tab shows a game that isn't live, if the homepage links the VR tab before it has a live game, or if a picture is missing.
+
+The VR tab was prepared on the local branch `vr-tab` and goes live together with the first VR game, Safe Water VR. Its picture goes in `images/safe-water-vr.png`.

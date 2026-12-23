@@ -13,7 +13,7 @@
   if (document.getElementById('scf-more')) return;
   var here = location.pathname.split('/')[1] || '';
   fetch(BASE + 'games.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
-    var others = d.games.filter(function (g) { return g.slug !== here; });
+    var others = d.games.filter(function (g) { return g.slug !== here && g.platform !== 'vr'; });
     if (!others.length) return;
     var g = others[Math.floor(Math.random() * others.length)];
     var css = document.createElement('style');
