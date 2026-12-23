@@ -1,0 +1,44 @@
+name: Report a problem
+description: Something in the game didn't work, looked wrong or was confusing.
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to tell us. **Everything you write here is public**, so please don't include your name, email address or any other personal details.
+  - type: input
+    id: where
+    attributes:
+      label: Where did it happen?
+      description: The world and level, hole or passage, for example "World 3, level 7" or "Hole 4".
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: What were you playing on?
+      options:
+        - Phone
+        - Tablet
+        - Computer
+        - VR headset
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Which browser? (optional)
+      placeholder: Safari, Chrome, Firefox, Meta Quest Browser…
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you expect to happen, and what happened instead? A screenshot helps if you have one.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Game version (optional)
+      description: It's at the bottom of the game page, for example v1.4.6.
