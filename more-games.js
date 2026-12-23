@@ -34,7 +34,7 @@
     box.querySelector('b').textContent = g.name;
     box.querySelector('.scf-hook').textContent = g.hook;
     document.head.appendChild(css);
-    var foot = document.querySelector('body > footer') || document.querySelector('footer');
+    var foot = document.querySelector('.scf-foot') || document.querySelector('body > footer') || document.querySelector('footer');
     if (foot && foot.parentNode) foot.parentNode.insertBefore(box, foot); else document.body.appendChild(box);
   }).catch(function () {});
 })();
