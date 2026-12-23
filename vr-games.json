@@ -1,6 +1,32 @@
 {
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
-    {"slug": "safe-water-vr", "platform": "vr", "name": "Safe Water VR", "hook": "Read the chart, look out for the buoys and bring her in.", "image": "safe-water-vr.png", "live": true}
+    {
+      "slug": "featherway-vr",
+      "platform": "vr",
+      "name": "Featherway VR",
+      "hook": "Golf with a bow. Hit the target in the fewest arrows.",
+      "image": "featherway-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
+      "slug": "gull-in-one-vr",
+      "platform": "vr",
+      "name": "Gull in One VR",
+      "hook": "Too windy to fly. Perfect for putting.",
+      "image": "gull-in-one-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
+      "slug": "safe-water-vr",
+      "platform": "vr",
+      "name": "Safe Water VR",
+      "hook": "Read the chart, look out for the buoys and bring her in.",
+      "image": "safe-water-vr.png",
+      "live": true,
+      "trial": true
+    }
   ]
 }

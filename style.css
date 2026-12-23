@@ -87,3 +87,4 @@ nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px
 .howto{padding:44px 0 8px}
 .howto ol{margin:14px 0 0;padding-left:22px;max-width:40em;line-height:1.5}
 .howto li+li{margin-top:6px}
+.game .trial,.featured .trial{display:inline-block;margin:10px 0 0;padding:2px 10px;border-radius:999px;background:var(--mist);color:var(--navy);font-weight:700;font-size:14px}
