@@ -1,6 +1,12 @@
 {
  "games": [
   {
+   "slug": "dark-fairway",
+   "name": "Dark Fairway",
+   "hook": "All you can see is lights. Where is everybody going?",
+   "image": "images/dark-fairway.png"
+  },
+  {
    "slug": "no-left-left",
    "name": "No Left Left",
    "hook": "Every gate makes you forget how to walk one way. You pick which.",
