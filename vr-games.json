@@ -11,6 +11,15 @@
       "trial": true
     },
     {
+      "slug": "kites-can-vr",
+      "platform": "vr",
+      "name": "Kites Can VR",
+      "hook": "Seagulls can't fly in this wind. Kites can. Learn to kitesurf in ten lessons, then try the challenges.",
+      "image": "kites-can-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "wrong-hemisphere-vr",
       "platform": "vr",
       "name": "Wrong Hemisphere VR",
