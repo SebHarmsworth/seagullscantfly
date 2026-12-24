@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "wrong-hemisphere-vr",
+      "platform": "vr",
+      "name": "Wrong Hemisphere VR",
+      "hook": "Hold the Earth in your hands and plant your flag on countries and capitals.",
+      "image": "wrong-hemisphere-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "featherway-vr",
       "platform": "vr",
       "name": "Featherway VR",
