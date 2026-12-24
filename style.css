@@ -88,3 +88,11 @@ nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px
 .howto ol{margin:14px 0 0;padding-left:22px;max-width:40em;line-height:1.5}
 .howto li+li{margin-top:6px}
 .game .trial,.featured .trial{display:inline-block;margin:10px 0 0;padding:2px 10px;border-radius:999px;background:var(--mist);color:var(--navy);font-weight:700;font-size:14px}
+.legal{padding:44px 0 56px}
+.legal>*{max-width:42em}
+.legal h1{font-size:clamp(34px,6vw,48px);margin:0 0 14px}
+.legal h2{font-size:24px;margin:34px 0 8px}
+.legal p,.legal li{line-height:1.6;margin:0 0 10px}
+.legal ul{padding-left:22px;margin:0}
+.legal .lede{font-size:20px}
+.legal .updated{opacity:.8;font-size:15px}
