@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "four-faults-vr",
+      "platform": "vr",
+      "name": "Four Faults VR",
+      "hook": "Showjumping, with the reins in your hands.",
+      "image": "four-faults-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "wrong-hemisphere-vr",
       "platform": "vr",
       "name": "Wrong Hemisphere VR",
