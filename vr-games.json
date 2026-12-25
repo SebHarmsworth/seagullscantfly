@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "wrong-tern-vr",
+      "platform": "vr",
+      "name": "Wrong Tern VR",
+      "hook": "A tern took a wrong turn. Find her in a hundred mazes.",
+      "image": "wrong-tern-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "fourteen-metres-vr",
       "platform": "vr",
       "name": "Fourteen Metres VR",
