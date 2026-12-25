@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "vowel-cove",
+      "name": "Vowel Cove",
+      "hook": "At every vowel, turn a corner. At every other letter, keep going.",
+      "image": "images/vowel-cove.png"
+    },
+    {
       "slug": "trig-and-tarn",
       "name": "Trig and Tarn",
       "hook": "You have a map, a compass and a hill in the way. Lead on.",
