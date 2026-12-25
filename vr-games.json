@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "fourteen-metres-vr",
+      "platform": "vr",
+      "name": "Fourteen Metres VR",
+      "hook": "Learn to fence, then fence for the world title.",
+      "image": "fourteen-metres-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "hedge-and-ditch-vr",
       "platform": "vr",
       "name": "Hedge and Ditch VR",
