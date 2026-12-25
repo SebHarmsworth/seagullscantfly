@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "pocket-ladder",
+      "name": "Pocket Ladder",
+      "hook": "One word, one ladder and one spare letter in your pocket.",
+      "image": "images/pocket-ladder.png"
+    },
+    {
       "slug": "vowel-cove",
       "name": "Vowel Cove",
       "hook": "At every vowel, turn a corner. At every other letter, keep going.",
