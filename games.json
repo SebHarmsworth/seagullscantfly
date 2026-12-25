@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "ebb-and-nine",
+      "name": "Ebb and Nine",
+      "hook": "Fill the grid, then the tide comes in and changes the numbers.",
+      "image": "images/ebb-and-nine.png"
+    },
+    {
       "slug": "pocket-ladder",
       "name": "Pocket Ladder",
       "hook": "One word, one ladder and one spare letter in your pocket.",
