@@ -41,6 +41,7 @@ select,input{font-size:max(16px,1em)}
 <main>
   <!-- The puzzle picks itself from the date. data-first is the day number 1 came out. Nothing here needs a daily update. -->
   <div id="daily" data-first="2026-12-26">
+    <nav class="daily-tabs" aria-label="Daily puzzles"><ul><li><a href="./" data-tab="ladder" aria-current="page">Word ladder<i></i></a></li><li><a href="search/" data-tab="search">Word search<i></i></a></li><li><a href="sudoku/" data-tab="sudoku">Sudoku<i></i></a></li></ul></nav>
     <p id="wait">Fetching today’s ladder. If it doesn’t appear, refresh the page. It needs JavaScript.</p>
     <div id="play" hidden>
       <section>
@@ -69,5 +70,6 @@ select,input{font-size:max(16px,1em)}
 </main>
 <footer class="wrap"><p>© 2026 Seagulls Can’t Fly · <a href="../privacy/">Privacy and legal</a> · <a href="https://github.com/SebHarmsworth/pocket-ladder/issues/new?template=problem.yml" target="_blank" rel="noopener">Report a problem</a> on GitHub (you need a free account, and reports are public) · Word list from <a href="http://wordlist.aspell.net/">SCOWL</a></p></footer>
 <script src="https://sebharmsworth.github.io/pocket-ladder/daily.js"></script>
+<script src="tabs.js"></script>
 </body>
 </html>

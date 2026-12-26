@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seagulls Can’t Fly">
+<meta property="og:title" content="Daily word search | Seagulls Can’t Fly">
+<meta property="og:description" content="A new word search every day, the same one for everybody. Turn a corner at every vowel.">
+<meta property="og:url" content="https://sebharmsworth.github.io/seagullscantfly/daily/search/">
+<meta property="og:image" content="https://sebharmsworth.github.io/vowel-cove/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Daily word search | Seagulls Can’t Fly</title>
+<meta name="description" content="A new word search every day, the same one for everybody. Turn a corner at every vowel.">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../shell.css">
+<link rel="stylesheet" href="https://sebharmsworth.github.io/vowel-cove/daily.css">
+<style id="scf-touch">/* Seagulls Can't Fly phone and tablet fixes: quick taps never zoom (pinch zoom still works), and boards fit short landscape screens */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,a,select,label,input,summary,[role=button]{touch-action:manipulation}
+button{-webkit-tap-highlight-color:transparent}
+select,input{font-size:max(16px,1em)}
+@media (orientation:landscape) and (max-height:540px){canvas{max-height:calc(100svh - 20px)!important;width:auto!important;height:auto!important;max-width:100%!important;margin-left:auto;margin-right:auto}}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#daily">Skip to today’s puzzle</a>
+<header>
+  <a class="brand" href="https://seagullscantfly.com/"><img src="../../images/logo.png" width="586" height="250" alt="Seagulls Can’t Fly shop"></a>
+  <nav aria-label="Main">
+    <a href="../../">Games</a>
+    <a href="../" aria-current="page">Daily</a>
+    <a href="../../vr/">VR games</a>
+    <a href="https://seagullscantfly.com/">T-shirts</a>
+  </nav>
+</header>
+<main>
+  <!-- The puzzle picks itself from the date. data-first is the day number 1 came out. Nothing here needs a daily update. -->
+  <div id="daily" data-first="2026-12-26">
+    <nav class="daily-tabs" aria-label="Daily puzzles"><ul><li><a href="../" data-tab="ladder">Word ladder<i></i></a></li><li><a href="./" data-tab="search" aria-current="page">Word search<i></i></a></li><li><a href="../sudoku/" data-tab="sudoku">Sudoku<i></i></a></li></ul></nav>
+    <p id="wait">Fetching today’s puzzle. If it doesn’t appear, refresh the page. It needs JavaScript.</p>
+    <div id="play" hidden>
+      <section>
+        <h1 id="title"></h1>
+        <p id="date"></p>
+        <p class="rule">Find every word. Go up, down, left or right from letter to letter. <b>At a vowel, turn a corner. At any other letter, go straight on.</b></p>
+        <div class="duo">
+          <div id="chart"><div id="board" role="group" aria-label="Letter grid"></div><svg id="lines" aria-hidden="true"></svg></div>
+          <div class="side">
+            <div id="list"><h2 id="theme"></h2><ul id="words" aria-label="Words to find"></ul></div>
+            <p id="msg" role="status"></p>
+            <div class="acts"><button id="undo">Undo</button><button id="reset">Clear</button><button id="hint">Hint</button></div>
+            <button id="share" hidden>Share my result</button><textarea id="text" readonly hidden aria-label="Your result, ready to copy"></textarea><p id="next" hidden></p>
+            <details><summary>Show me how</summary><div class="show"><svg viewBox="0 0 132 90" aria-hidden="true"><g fill="#fffdf7"><rect x="2" y="2" width="40" height="40" rx="9"/><rect x="90" y="46" width="40" height="40" rx="9"/><rect x="46" y="46" width="40" height="40" rx="9"/></g><g fill="#ffdcbd"><rect x="2" y="46" width="40" height="40" rx="9"/><rect x="90" y="46" width="40" height="40" rx="9"/></g><path d="M22 22V66H110" fill="none" stroke="#086e70" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/><g font-family="Fredoka,sans-serif" font-weight="600" font-size="24" text-anchor="middle" fill="#143951"><text x="22" y="31">W</text><text x="22" y="75" fill="#97341d">A</text><text x="66" y="75">V</text><text x="110" y="75" fill="#97341d">E</text></g></svg><p>W to A. A is a vowel, so turn. V isn’t, so go straight on to E.</p></div>
+            <ul><li>The first and last letters are free, because there’s nothing to turn between.</li><li>A word can’t use the same tile twice, but two words can share one.</li><li>Some words are also spelt out along a path that breaks the rule. Those are the traps.</li></ul></details>
+          </div>
+        </div>
+      </section>
+      <aside>
+        <h2>This week</h2>
+        <p>Two words on Monday, six by Sunday.</p>
+        <ol id="week" reversed></ol>
+        <p id="stats"></p>
+      </aside>
+    </div>
+  </div>
+  <section class="after wrap">
+    <h2>One a day not enough?</h2>
+    <p>Vowel Cove has 100 more levels in ten places, and all of them are open today.</p>
+    <a class="play" href="https://sebharmsworth.github.io/vowel-cove/">Play Vowel Cove</a>
+  </section>
+</main>
+<footer class="wrap"><p>© 2026 Seagulls Can’t Fly · <a href="../../privacy/">Privacy and legal</a> · <a href="https://github.com/SebHarmsworth/vowel-cove/issues/new?template=problem.yml" target="_blank" rel="noopener">Report a problem</a> on GitHub (you need a free account, and reports are public)</p></footer>
+<script src="../shell.js"></script>
+<script src="https://sebharmsworth.github.io/vowel-cove/daily.js"></script>
+<script src="../tabs.js"></script>
+</body>
+</html>

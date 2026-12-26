@@ -35,7 +35,11 @@ Every game loads `more-games.js` from this site, which shows a "Play another gam
 
 ## The Daily tab
 
-`daily/index.html` shows a new Pocket Ladder puzzle every day. It needs no daily update: the page picks the puzzle from the date. The puzzles and code are `daily.js` and `daily.css` in the pocket-ladder repo. `data-first` in the page is the day number 1 came out, so don’t change it.
+Three puzzles a day: `daily/index.html` (word ladder), `daily/search/` (word search) and `daily/sudoku/`. They need no daily update: each page picks its puzzle from the date.
+
+- The puzzles and boards are `daily.js` and `daily.css` in the pocket-ladder, vowel-cove and ebb-and-nine repos.
+- `daily/shell.js` and `shell.css` hold what the word search and sudoku share: dates, streaks, the week, the clock and sharing. `daily/tabs.js` puts the ticks on the tabs.
+- `data-first` in each page is the day number 1 came out, so don't change it.
 
 ## Browser games and VR games
 

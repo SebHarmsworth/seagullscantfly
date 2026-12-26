@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Seagulls Can’t Fly">
+<meta property="og:title" content="Daily sudoku | Seagulls Can’t Fly">
+<meta property="og:description" content="A new sudoku every day, the same one for everybody. When the tide comes in, the numbers change.">
+<meta property="og:url" content="https://sebharmsworth.github.io/seagullscantfly/daily/sudoku/">
+<meta property="og:image" content="https://sebharmsworth.github.io/ebb-and-nine/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Daily sudoku | Seagulls Can’t Fly</title>
+<meta name="description" content="A new sudoku every day, the same one for everybody. When the tide comes in, the numbers change.">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../shell.css">
+<link rel="stylesheet" href="https://sebharmsworth.github.io/ebb-and-nine/daily.css">
+<style id="scf-touch">/* Seagulls Can't Fly phone and tablet fixes: quick taps never zoom (pinch zoom still works), and boards fit short landscape screens */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,a,select,label,input,summary,[role=button]{touch-action:manipulation}
+button{-webkit-tap-highlight-color:transparent}
+select,input{font-size:max(16px,1em)}
+@media (orientation:landscape) and (max-height:540px){canvas{max-height:calc(100svh - 20px)!important;width:auto!important;height:auto!important;max-width:100%!important;margin-left:auto;margin-right:auto}}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#daily">Skip to today’s puzzle</a>
+<header>
+  <a class="brand" href="https://seagullscantfly.com/"><img src="../../images/logo.png" width="586" height="250" alt="Seagulls Can’t Fly shop"></a>
+  <nav aria-label="Main">
+    <a href="../../">Games</a>
+    <a href="../" aria-current="page">Daily</a>
+    <a href="../../vr/">VR games</a>
+    <a href="https://seagullscantfly.com/">T-shirts</a>
+  </nav>
+</header>
+<main>
+  <!-- The puzzle picks itself from the date. data-first is the day number 1 came out. Nothing here needs a daily update. -->
+  <div id="daily" data-first="2026-12-26">
+    <nav class="daily-tabs" aria-label="Daily puzzles"><ul><li><a href="../" data-tab="ladder">Word ladder<i></i></a></li><li><a href="../search/" data-tab="search">Word search<i></i></a></li><li><a href="./" data-tab="sudoku" aria-current="page">Sudoku<i></i></a></li></ul></nav>
+    <p id="wait">Fetching today’s puzzle. If it doesn’t appear, refresh the page. It needs JavaScript.</p>
+    <div id="play" hidden>
+      <section>
+        <h1 id="title"></h1>
+        <p id="date"></p>
+        <p class="rule" id="rule"></p>
+        <div class="duo">
+          <div id="board" role="group" aria-label="Sudoku board"></div>
+          <div class="side">
+            <p id="msg" role="status"></p>
+            <div id="pad" role="group" aria-label="Numbers"></div>
+            <div class="acts" id="acts"><button id="no" aria-pressed="false">Notes</button><button id="er">Erase</button><button id="un">Undo</button><button id="hi">Hint</button></div>
+            <button id="share" hidden>Share my result</button><textarea id="text" readonly hidden aria-label="Your result, ready to copy"></textarea><p id="next" hidden></p>
+            <button id="tide"></button>
+            <details><summary>How it works</summary><ul id="how"></ul></details>
+          </div>
+        </div>
+      </section>
+      <aside>
+        <h2>This week</h2>
+        <p>Small boards on Monday and Tuesday, deep water by Sunday.</p>
+        <ol id="week" reversed></ol>
+        <p id="stats"></p>
+      </aside>
+    </div>
+  </div>
+  <section class="after wrap">
+    <h2>One a day not enough?</h2>
+    <p>Ebb and Nine has 100 more levels, and the tide comes in on every one.</p>
+    <a class="play" href="https://sebharmsworth.github.io/ebb-and-nine/">Play Ebb and Nine</a>
+  </section>
+</main>
+<footer class="wrap"><p>© 2026 Seagulls Can’t Fly · <a href="../../privacy/">Privacy and legal</a> · <a href="https://github.com/SebHarmsworth/ebb-and-nine/issues/new?template=problem.yml" target="_blank" rel="noopener">Report a problem</a> on GitHub (you need a free account, and reports are public)</p></footer>
+<script src="../shell.js"></script>
+<script src="https://sebharmsworth.github.io/ebb-and-nine/daily.js"></script>
+<script src="../tabs.js"></script>
+</body>
+</html>
