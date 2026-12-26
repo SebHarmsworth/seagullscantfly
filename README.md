@@ -51,6 +51,7 @@ Seb's plan (2026-12-23): browser games stay on the homepage, and the homepage he
 
 - Browser games: `index.html` (featured card and grid) and `games.json`.
 - VR games: `vr/index.html` and `vr-games.json` only, each with `"platform": "vr"`. They never go in `games.json`, so the "Play another game" box never suggests them (`more-games.js` also skips anything marked `"platform": "vr"`).
+- The VR tab also shows small pictures: save the top 8:5 of the screenshot as `images/cards/GAME-vr.jpg` at 760 x 475. Never put the full PNG on a page: nine of them made the VR tab take 30 seconds on a slow phone.
 - Set `"live": true` in `vr-games.json` once a VR game's repo is live.
 - Before every push, run `python3 check-site.py`. It fails if a VR game reaches the homepage or `games.json`, if a page links a game missing from its list, if the VR tab shows a game that isn't live, if the homepage links the VR tab before it has a live game, or if a picture is missing.
 
