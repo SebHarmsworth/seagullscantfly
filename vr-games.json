@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "flightless-arms-vr",
+      "platform": "vr",
+      "name": "The Flightless Arms VR",
+      "hook": "Too windy to fly, so the gulls are at the pub. Pool, darts and a hundred pub challenges.",
+      "image": "flightless-arms-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "wrong-tern-vr",
       "platform": "vr",
       "name": "Wrong Tern VR",
