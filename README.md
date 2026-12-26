@@ -33,6 +33,10 @@ Every game loads `more-games.js` from this site, which shows a "Play another gam
 
 `COUNTER` at the top of `more-games.js` turns on the GoatCounter visitor count for every game at once.
 
+## The Daily tab
+
+`daily/index.html` shows a new Pocket Ladder puzzle every day. It needs no daily update: the page picks the puzzle from the date. The puzzles and code are `daily.js` and `daily.css` in the pocket-ladder repo. `data-first` in the page is the day number 1 came out, so don’t change it.
+
 ## Browser games and VR games
 
 Seb's plan (2026-12-23): browser games stay on the homepage, and the homepage hero is always a browser game. VR games have their own tab, `vr/index.html` (the "VR games" link in the nav). Every game, VR included, has its own repo.
