@@ -16,7 +16,7 @@
 <meta name="description" content="Puzzle games by Seagulls Can’t Fly that you play in your browser.">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#games">Skip to the games</a>
@@ -74,7 +74,7 @@
       </div>
       <!-- The featured game: the newest release, or a favourite. -->
       <a class="featured" href="https://sebharmsworth.github.io/ebb-and-nine/">
-        <img src="images/ebb-and-nine.png" width="1520" height="1060" alt="">
+        <img src="images/cards/ebb-and-nine.jpg" width="760" height="475" alt="">
         <div>
           <p class="new">Newest game</p>
           <h2>Ebb and Nine</h2>
@@ -85,112 +85,133 @@
     </div>
   </section>
 
+  <!-- The Daily tab's three puzzles. They change by themselves. -->
+  <section class="today wrap" aria-labelledby="today-h">
+    <div class="bar"><h2 id="today-h">Today’s puzzles</h2><p>Three new ones every day.</p></div>
+    <ul>
+      <li><a href="daily/">Word ladder<svg viewBox="0 0 40 40" fill="none" stroke="#143951" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 4V36M28 4V36M12 11H28M12 20H28M12 29H28"/></svg></a></li>
+      <li><a href="daily/search/">Word search<svg viewBox="0 0 40 40" fill="none" stroke="#143951" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="17" cy="17" r="11"/><path d="M25 25 35 35"/></svg></a></li>
+      <li><a href="daily/sudoku/">Sudoku<svg viewBox="0 0 40 40" fill="none" stroke="#143951" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5H35V35H5ZM15 5V35M25 5V35M5 15H35M5 25H35"/></svg></a></li>
+    </ul>
+  </section>
+
   <section class="games wrap" id="games">
     <div class="bar">
-      <h2>More games</h2>
+      <h2>All games</h2>
       <p>Free, with 100 levels in every game.</p>
     </div>
-    <!-- One <li class="game"> per game, newest first. See README.md. -->
+    <div class="filters" role="group" aria-label="Show games by kind" hidden>
+      <button aria-pressed="true" data-f="">All</button><button aria-pressed="false" data-f="words">Words and numbers</button><button aria-pressed="false" data-f="maps">Sea and hills</button><button aria-pressed="false" data-f="blocks">Boards and blocks</button>
+    </div>
+    <!-- Every game, the featured one included, newest first. See README.md. -->
     <ul class="grid">
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="words">
+        <a href="https://sebharmsworth.github.io/ebb-and-nine/">
+          <img src="images/cards/ebb-and-nine.jpg" width="760" height="475" alt="" loading="lazy">
+          <h3>Ebb and Nine</h3>
+          <p>Fill the grid, then the tide comes in and changes the numbers.</p>
+          <span class="play">Play<span class="sr"> Ebb and Nine</span></span>
+        </a>
+      </li>
+      <li class="game" data-kind="words">
         <a href="https://sebharmsworth.github.io/pocket-ladder/">
-          <img src="images/pocket-ladder.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/pocket-ladder.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Pocket Ladder</h3>
           <p>One word, one ladder and one spare letter in your pocket.</p>
           <span class="play">Play<span class="sr"> Pocket Ladder</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky">
+      <li class="game" data-kind="words">
         <a href="https://sebharmsworth.github.io/vowel-cove/">
-          <img src="images/vowel-cove.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/vowel-cove.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Vowel Cove</h3>
           <p>At every vowel, turn a corner. At every other letter, keep going.</p>
           <span class="play">Play<span class="sr"> Vowel Cove</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="maps">
         <a href="https://sebharmsworth.github.io/trig-and-tarn/">
-          <img src="images/trig-and-tarn.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/trig-and-tarn.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Trig and Tarn</h3>
           <p>You have a map, a compass and a hill in the way. Lead on.</p>
           <span class="play">Play<span class="sr"> Trig and Tarn</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="maps">
         <a href="https://sebharmsworth.github.io/safe-water/">
-          <img src="images/safe-water.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/safe-water.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Safe Water</h3>
           <p>A chart, a wheel, and a harbour on the far side of the mud.</p>
           <span class="play">Play<span class="sr"> Safe Water</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="maps">
         <a href="https://sebharmsworth.github.io/dark-fairway/">
-          <img src="images/dark-fairway.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/dark-fairway.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Dark Fairway</h3>
           <p>All you can see is lights. Where is everybody going?</p>
           <span class="play">Play<span class="sr"> Dark Fairway</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/no-left-left/">
-          <img src="images/no-left-left.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/no-left-left.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>No Left Left</h3>
           <p>Every gate makes you forget how to walk one way. You pick which.</p>
           <span class="play">Play<span class="sr"> No Left Left</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky logic">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/heavy-gull/">
-          <img src="images/heavy-gull.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/heavy-gull.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Heavy Gull</h3>
           <p>The raft tips toward wherever you stand, and every barrel rolls downhill.</p>
           <span class="play">Play<span class="sr"> Heavy Gull</span></span>
         </a>
       </li>
-      <li class="game" data-tags="gentle logic">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/shadow-causeway/">
-          <img src="images/shadow-causeway.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/shadow-causeway.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Shadow Causeway</h3>
           <p>Shadows are solid ground, and they all point the way you walk.</p>
           <span class="play">Play<span class="sr"> Shadow Causeway</span></span>
         </a>
       </li>
-      <li class="game" data-tags="logic">
+      <li class="game" data-kind="words">
         <a href="https://sebharmsworth.github.io/carry-the-post/">
-          <img src="images/carry-the-post.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/carry-the-post.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Carry the Post</h3>
           <p>Every dial you turn posts its number to the next one.</p>
           <span class="play">Play<span class="sr"> Carry the Post</span></span>
         </a>
       </li>
-      <li class="game" data-tags="logic">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/borrowed-dimensions/">
-          <img src="images/borrowed-dimensions.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/borrowed-dimensions.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Borrowed Dimensions</h3>
           <p>That wall is too tall. That plank is too short. Take from one, give to the other.</p>
           <span class="play">Play<span class="sr"> Borrowed Dimensions</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/delete-reality/">
-          <img src="images/delete-reality.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/delete-reality.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Delete Reality</h3>
           <p>Delete one red block, and every red block is gone. Everywhere. For good.</p>
           <span class="play">Play<span class="sr"> Delete Reality</span></span>
         </a>
       </li>
-      <li class="game" data-tags="gentle logic">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/pun-patch/">
-          <img src="images/pun-patch.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/pun-patch.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Pun Patch</h3>
           <p>Plant every seedling where it's happy.</p>
           <span class="play">Play<span class="sr"> Pun Patch</span></span>
         </a>
       </li>
-      <li class="game" data-tags="tricky">
+      <li class="game" data-kind="blocks">
         <a href="https://sebharmsworth.github.io/loopwing/">
-          <img src="images/loopwing.png" width="1520" height="1060" alt="" loading="lazy">
+          <img src="images/cards/loopwing.jpg" width="760" height="475" alt="" loading="lazy">
           <h3>Loopwing</h3>
           <p>Your past self is your only teammate.</p>
           <span class="play">Play<span class="sr"> Loopwing</span></span>
@@ -208,5 +229,11 @@
   </section>
 </main>
 <footer class="wrap"><p>© 2026 Seagulls Can’t Fly · <a href="privacy/">Privacy and legal</a> · <a href="https://github.com/SebHarmsworth/seagullscantfly/issues/new?template=problem.yml" target="_blank" rel="noopener">Report a problem</a> on GitHub (you need a free account, and reports are public)</p></footer>
+<script>
+const f=document.querySelector('.filters');f.hidden=false;
+f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('.game').forEach(g=>g.hidden=!!b.dataset.f&&g.dataset.kind!==b.dataset.f)});
+</script>
 </body>
 </html>

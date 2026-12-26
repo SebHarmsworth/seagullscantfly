@@ -4,14 +4,14 @@ Static studio site, served by GitHub Pages from the root of `main`. No build ste
 
 ## Add a released game
 
-1. Save a 1520 x 1060 screenshot as `images/GAME.png`. The page shows the top part of it, so keep the board near the top.
-2. Make it the featured game: change the link, picture, name and hook in `<a class="featured">` in `index.html`.
-3. Move the game that was featured into the grid, at the top of `<ul class="grid">`:
+1. Save a 1520 x 1060 screenshot as `images/GAME.png` (the "Play another game" box uses it).
+2. Crop it to the board, with no menus, in an 8:5 shape, and save it as `images/cards/GAME.jpg` at 760 x 475. The home page uses this one.
+3. Add the game at the top of `<ul class="grid">` in `index.html`. The grid lists every game, including the featured one:
 
 ```html
-<li class="game" data-tags="gentle logic">
+<li class="game" data-kind="words">
   <a href="https://sebharmsworth.github.io/GAME-REPO/">
-    <img src="images/GAME.png" width="1520" height="1060" alt="" loading="lazy">
+    <img src="images/cards/GAME.jpg" width="760" height="475" alt="" loading="lazy">
     <h3>Game name</h3>
     <p>One-line hook.</p>
     <span class="play">Play<span class="sr"> Game name</span></span>
@@ -19,7 +19,11 @@ Static studio site, served by GitHub Pages from the root of `main`. No build ste
 </li>
 ```
 
-`data-tags` takes any of `gentle`, `tricky` and `logic`. The filter buttons that use them are added once there are about eight games; then the grid lists every game, including the featured one, under "All games".
+4. To feature it, change the link, picture, name and hook in `<a class="featured">`.
+
+`data-kind` picks the filter button that shows the game: `words` (Words and numbers), `maps` (Sea and hills) or `blocks` (Boards and blocks).
+
+If you change `style.css`, raise the number in `style.css?v=2` in `index.html`, so nobody sees the old styles.
 
 Only list games that are live.
 
