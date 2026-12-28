@@ -21,7 +21,7 @@ Static studio site, served by GitHub Pages from the root of `main`. No build ste
 
 4. To feature it, change the link, picture, name and hook in `<a class="featured">`.
 
-`data-kind` picks the filter button that shows the game: `words` (Words and numbers), `maps` (Sea and hills) or `blocks` (Boards and blocks).
+`data-kind` picks the filter button that shows the game: `words` (Words and numbers), `maps` (Sea and hills), `blocks` (Boards and blocks) or `draw` (Drawing).
 
 If you change `style.css`, raise the number in `style.css?v=2` in `index.html`, so nobody sees the old styles.
 

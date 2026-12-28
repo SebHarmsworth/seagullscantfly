@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "pencil-ahoy",
+      "name": "Pencil Ahoy",
+      "hook": "Learn to draw one step at a time, then paint a sunset.",
+      "image": "images/pencil-ahoy.png"
+    },
+    {
       "slug": "ebb-and-nine",
       "name": "Ebb and Nine",
       "hook": "Fill the grid, then the tide comes in and changes the numbers.",
