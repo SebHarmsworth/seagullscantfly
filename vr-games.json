@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "piano-lessons-vr",
+      "platform": "vr",
+      "name": "Piano Lessons VR",
+      "hook": "A short piano lesson each day, on your own keyboard or a drawn one on your table. Falling notes, pop-up gulls and original tunes.",
+      "image": "piano-lessons-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "flightless-arms-vr",
       "platform": "vr",
       "name": "The Flightless Arms VR",
