@@ -1,6 +1,12 @@
 {
   "games": [
     {
+      "slug": "skipper-gull-chess",
+      "name": "Skipper Gull Chess",
+      "hook": "Learn chess from the very first move, with three fresh boards every day.",
+      "image": "images/skipper-gull-chess.png"
+    },
+    {
       "slug": "pencil-ahoy",
       "name": "Pencil Ahoy",
       "hook": "Learn to draw one step at a time, then paint a sunset.",
