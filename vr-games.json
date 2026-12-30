@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "mind-the-boom-vr",
+      "platform": "vr",
+      "name": "Mind the Boom VR",
+      "hook": "Dinghy sailing with a real tiller and rope in your hands. Three gulls want to race you.",
+      "image": "mind-the-boom-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "rapidly-sinking-vr",
       "platform": "vr",
       "name": "Rapidly Sinking VR",
