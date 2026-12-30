@@ -11,11 +11,11 @@
       "trial": true
     },
     {
-      "slug": "cod-almighty-vr",
+      "slug": "reel-nuisance-vr",
       "platform": "vr",
-      "name": "Cod Almighty VR",
+      "name": "Reel Nuisance VR",
       "hook": "Cast, wait, strike, and mind the gulls. Fish a lake, a harbour wall and a wreck with real swings of your arm.",
-      "image": "cod-almighty-vr.png",
+      "image": "reel-nuisance-vr.png",
       "live": true,
       "trial": true
     },
