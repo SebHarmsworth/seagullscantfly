@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "rapidly-sinking-vr",
+      "platform": "vr",
+      "name": "Rapidly Sinking VR",
+      "hook": "Race past giant waterfalls and through sea caves. A hundred races in ten places based on real rivers and coasts.",
+      "image": "rapidly-sinking-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "clipped-wings-vr",
       "platform": "vr",
       "name": "Clipped Wings VR",
