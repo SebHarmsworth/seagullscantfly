@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "belay-that-vr",
+      "platform": "vr",
+      "name": "Belay That VR",
+      "hook": "Rock climbing with your own two hands. Read the holds, save your arms, and don’t look down.",
+      "image": "belay-that-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "cod-almighty-vr",
       "platform": "vr",
       "name": "Cod Almighty VR",
