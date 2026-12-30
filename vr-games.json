@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "clipped-wings-vr",
+      "platform": "vr",
+      "name": "Clipped Wings VR",
+      "hook": "Real flying lessons in a light aircraft, taught by a gull who can’t fly.",
+      "image": "clipped-wings-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "piano-lessons-vr",
       "platform": "vr",
       "name": "Piano Lessons VR",
