@@ -2,6 +2,15 @@
   "note": "VR games only. They live on the VR games tab (vr/index.html), never in games.json, the homepage hero or the homepage grid. Run python3 check-site.py before pushing.",
   "games": [
     {
+      "slug": "cod-almighty-vr",
+      "platform": "vr",
+      "name": "Cod Almighty VR",
+      "hook": "Cast, wait, strike, and mind the gulls. Fish a lake, a harbour wall and a wreck with real swings of your arm.",
+      "image": "cod-almighty-vr.png",
+      "live": true,
+      "trial": true
+    },
+    {
       "slug": "mind-the-boom-vr",
       "platform": "vr",
       "name": "Mind the Boom VR",
